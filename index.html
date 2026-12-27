@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Namitha NP | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">NAMITHA<span>.</span></a>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">☀ Light mode</button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Namitha <span>NP</span></h1>
+        <h2>Computer Science Student &amp; Aspiring Developer</h2>
+        <p class="hero-description">I enjoy learning technology and building simple, useful and creative digital experiences.</p>
+        <a class="button" href="#projects">Explore my work</a>
+      </div>
+      <div class="hero-mark" aria-hidden="true">&lt;/&gt;</div>
+    </section>
+    <section class="content-section" id="about">
+      <p class="section-label">01 / INTRODUCTION</p><h2>About <span>Me</span></h2>
+      <p class="section-copy">I am a Computer Science student interested in frontend development, problem solving and user-friendly design. I am strengthening my skills through hands-on practice and personal projects.</p>
+    </section>
+    <section class="content-section" id="skills">
+      <p class="section-label">02 / WHAT I USE</p><h2>My <span>Skills</span></h2>
+      <ul class="skill-list">
+        <li>HTML</li><li>CSS</li><li>Java</li><li>Python Basics</li><li>UI/UX Basics</li><li>Problem Solving</li>
+      </ul>
+    </section>
+    <section class="content-section" id="projects">
+      <p class="section-label">03 / SELECTED WORK</p><h2>My <span>Projects</span></h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900" alt="Laptop on a desk displaying a code editor">
+          <div class="project-info"><p class="project-number">PROJECT 01</p><h3>Personal Portfolio</h3><p>A responsive webpage introducing my skills, background and work.</p></div>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1551650975-87de93b7c217?w=900" alt="Smartphone showing a mobile application interface">
+          <div class="project-info"><p class="project-number">PROJECT 02</p><h3>Task Manager Concept</h3><p>A concept for organising everyday tasks in a clear and simple way.</p></div>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Person using a laptop for a digital project">
+          <div class="project-info"><p class="project-number">PROJECT 03</p><h3>Learning Projects</h3><p>Small exercises completed while learning to code.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="content-section contact-section" id="contact">
+      <p class="section-label">04 / GET IN TOUCH</p><h2>Contact <span>Me</span></h2>
+      <p class="section-copy">Have a project idea or want to connect? Send a message.</p>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" placeholder="Your email" required aria-describedby="emailError">
+        <p class="form-message error-message" id="emailError" role="alert"></p>
+        <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+        <button class="button" type="submit">Send message</button>
+      </form>
+      <p class="form-note" id="formStatus" aria-live="polite">This sample form checks your input in the browser; it does not send a message to a server.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Namitha NP. Built with HTML, CSS &amp; JavaScript.</p><a href="#home">Back to top ↑</a></footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
